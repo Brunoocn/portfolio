@@ -9,7 +9,14 @@
 const SITE_CONFIG = {
   // Enquanto true, o site mostra uma faixa discreta avisando que
   // valores e condições estão em revisão. Mude para false ao publicar.
-  draft: true,
+  draft: false,
+
+  // Fotos que já têm lugar fixo no site e por isso ficam fora do portfólio,
+  // para nenhuma imagem aparecer repetida sem necessidade.
+  // A foto da abertura (recorte de m-yas-paleta): fica fora do portfólio.
+  // Fotos que não entram na grade das maquiagens: a da capa e as que vão ser
+  // substituídas. A Make Social fica com "foto em breve" até a nova chegar.
+  reservedImages: ["assets/img/m-yas-paleta", "assets/img/m-yas-paleta-perfil"],
 
   brand: {
     name: "YDisesare Studio",
@@ -23,9 +30,8 @@ const SITE_CONFIG = {
 
   seasonalCampaign: {
     enabled: true,
-    title: "Festas de fim de ano",
-    lead: "Confraternização, formatura, Natal. A agenda de dezembro vai até a véspera.",
-    text: "Atendimentos até 24 de dezembro."
+    title: "Festas de fim de ano",   // usado só na faixa do topo
+    text: "Atendimentos até 24 de dezembro"
   },
 
   booking: {
@@ -42,6 +48,18 @@ const SITE_CONFIG = {
     endDate: "2026-12-24",
     closedWeekdays: [],       // 0 = domingo, 6 = sábado
     blockedDates: [],         // ["2026-12-20"]
+
+    // A agenda do ano seguinte. Segue os mesmos dias da semana, horários e
+    // duração. Os feriados e as folgas da Yasmim entram em blockedDatesNext,
+    // no mesmo formato ("2027-01-01").
+    nextYear: {
+      enabled: true,
+      year: 2027,
+      startDate: "2027-01-01",
+      endDate: "2027-12-31",
+      note: "A agenda de 2027 segue os mesmos dias e horários. Feriados e folgas ainda vão ser confirmados pela Yasmim."
+    },
+    blockedDatesNext: [],
     // Apenas para o modo demonstração: horários que aparecem como ocupados
     demoBookedSlots: {
       "2026-12-12": ["12:00", "18:00"],
@@ -73,16 +91,21 @@ const SITE_CONFIG = {
   },
 
   about: {
-    // Texto tirado da fala da Yasmim no vídeo de apresentação. Confirmar com ela antes de publicar.
+    // Texto adaptado a partir do que a Yasmim conta sobre a trajetória dela.
+    // Não é a mesma copy do vídeo. Confirmar com ela antes de publicar.
     pending: false,
     title: "Prazer, Yasmim",
-    lead: "Maquiadora e fundadora da YDisesare Studio, em São Paulo.",
+    lead: "Maquiadora em São Paulo, à frente da YDisesare Studio.",
     paragraphs: [
-      "Minha história com a maquiagem começou cedo, com 13 anos. Em 2019 eu tirei esse sonho do papel e dei os primeiros passos.",
-      "De lá pra cá muita coisa mudou. Eu cresci, aprendi e evoluí, e hoje estou aqui começando uma fase nova.",
-      "Na cadeira, o que eu faço é maquiagem que respeita o seu rosto. Nada de máscara, nada de padrão: pele viva, traço limpo e você se reconhecendo no espelho."
+      "Comecei a maquiar aos treze anos, por gosto. Em 2019 virou profissão.",
+      "O que mudou de lá pra cá foi o olhar. Hoje eu parto do rosto de quem está na cadeira, não de um modelo pronto: pele leve, traço limpo e nada que você não reconheça no espelho."
     ],
-    quote: "Sejam muito bem-vindas a essa nova fase."
+    quote: "",
+    sequence: [
+      { src: "assets/img/m-yas-paleta-perfil", alt: "Yasmim de perfil, escolhendo as cores na paleta" },
+      { src: "assets/img/m-yasmim-retrato", alt: "Retrato da Yasmim Disesare" },
+      { src: "assets/img/m-yas-paleta", alt: "Yasmim com a paleta na mão, olhando para a câmera" }
+    ]
   },
 
   /*
@@ -94,10 +117,10 @@ const SITE_CONFIG = {
     {
       id: "pele-resistente",
       theme: "resistente",        // visual da página da técnica
-      tagline: "Resiste à noite inteira.",
+      occasion: "Para festas longas, casamentos e eventos à noite.",
       name: "Pele Resistente",
       price: 270,
-      description: "Preparação e acabamento pensados para atravessar horas de festa, calor e flash sem perder o viço.",
+      description: "O foco desta produção é a pele. A preparação leva mais tempo, a cobertura é construída em camadas finas até uniformizar o tom e o acabamento é selado para se comportar melhor ao longo da noite. É o que a diferencia de uma maquiagem social comum, montada em menos etapas.",
       includes: ["Maquiagem completa"],
       // Texto da técnica e do processo criativo. Pedir para a Yasmim.
       technique: "",
@@ -111,10 +134,10 @@ const SITE_CONFIG = {
     {
       id: "make-social-penteado",
       theme: "social",        // visual da página da técnica
-      tagline: "Sem correr de um canto para o outro.",
+      occasion: "Para jantares, aniversários e festas.",
       name: "Make Social + Penteado",
       price: 350,
-      description: "Maquiagem e cabelo resolvidos no mesmo horário. Você sai pronta de uma vez só.",
+      description: "Maquiagem e penteado no mesmo atendimento, pensados em conjunto. O penteado é definido a partir da maquiagem, do que você vai vestir e do tipo de festa, em vez de ser resolvido separado. O ganho é de tempo e de coerência entre as duas coisas.",
       includes: ["Maquiagem", "Penteado"],
       technique: "",
       images: [
@@ -127,10 +150,10 @@ const SITE_CONFIG = {
     {
       id: "natural-make",
       theme: "natural",        // visual da página da técnica
-      tagline: "Você, só que descansada.",
+      occasion: "Para o dia a dia, trabalho, almoço e ensaios.",
       name: "Natural Make",
       price: 150,
-      description: "Pele uniforme, cor na medida e o olhar aberto. Para o almoço, a reunião ou o encontro.",
+      description: "Maquiagem leve, que mantém a textura da pele à mostra. A cobertura entra só onde é necessária, as cores ficam próximas do tom natural e o acabamento é discreto. Realça os traços sem mudar o rosto.",
       includes: ["Maquiagem natural"],
       note: "O penteado é agendado à parte.",
       technique: "",
@@ -146,10 +169,10 @@ const SITE_CONFIG = {
     {
       id: "debutante-formatura",
       theme: "debutante",        // visual da página da técnica
-      tagline: "A noite que vira álbum.",
+      occasion: "Para quinze anos, debutante e formatura.",
       name: "Debutante / Formatura",
       price: 380,
-      description: "Produção pensada para fotografar bem e resistir à pista.",
+      description: "Produção definida a partir do vestido, do tema da festa e do estilo de quem vai usar, sem fórmula pronta. Entra preparação de pele e um acabamento pensado para fotografar bem, já que boa parte da noite vira registro.",
       includes: ["Maquiagem completa"],
       technique: "",
       images: [
@@ -161,10 +184,10 @@ const SITE_CONFIG = {
     {
       id: "make-lux",
       theme: "lux",        // visual da página da técnica
-      tagline: "Tudo desenhado junto com você.",
+      occasion: "Para produções completas e personalizadas.",
       name: "Make Lux",
       price: null,
-      description: "A produção completa, com maquiagem e penteado semipreso ou tranças.",
+      description: "A produção mais elaborada do estúdio. Mais tempo em cada etapa: preparação de pele, desenho de olhos em mais camadas e acabamento trabalhado ponto a ponto, com penteado semipreso ou tranças. É para quem quer a produção inteira desenhada do começo ao fim.",
       includes: ["Maquiagem", "Penteado semipreso ou tranças"],
       technique: "",
       images: [

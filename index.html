@@ -1,239 +1,252 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>YDisesare Studio · Maquiagem em São Paulo</title>
-  <meta name="description" content="YDisesare Studio, da maquiadora Yasmim Disesare. Pele resistente, natural make, make lux, debutante e formatura, com atendimento a domicílio em São Paulo.">
-  <meta name="theme-color" content="#F7F3ED">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="YDisesare Studio · Maquiagem em São Paulo">
-  <meta property="og:description" content="Maquiadora em São Paulo, com atendimento a domicílio.">
-  <meta property="og:image" content="assets/img/modelo-marrom-og.jpg">
-  <meta property="og:locale" content="pt_BR">
-  <link rel="icon" href="assets/logo/mono-chocolate.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/img/yasmim-retrato-recorte-1800.webp" as="image">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YDisesare Studio · Yasmim Disesare, maquiadora em São Paulo</title>
+<meta name="description" content="Yasmim Disesare, maquiadora em São Paulo, atendimento a domicílio. Pele resistente, make social com penteado, natural, debutante e produção lux.">
+<meta name="theme-color" content="#FBF5F2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="YDisesare Studio · Maquiadora em São Paulo">
+<meta property="og:description" content="Maquiadora em São Paulo, atendimento a domicílio.">
+<meta property="og:image" content="assets/img/modelo-marrom-og.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo/mono-chocolate.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/c-yas-paleta-1600.webp" as="image">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body data-view="inicio">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<body>
 
-  <div class="intro" id="intro" aria-hidden="true">
-    <div class="intro__half intro__half--top"></div>
-    <div class="intro__half intro__half--bottom"></div>
-    <div class="intro__sign"><img src="assets/logo/assinatura-chocolate.svg" alt="" width="466" height="123"></div>
-  </div>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<a class="ribbon" id="ribbon" href="#agenda" hidden><span id="ribbonText"></span> <em>ver a agenda</em></a>
 
-  <header class="site-header" id="siteHeader">
-    <a class="ribbon" href="#festas" id="ribbon">
-      <span class="ribbon__item"><em>Festas de fim de ano</em><span class="ribbon__mid">Agenda aberta até 24 de dezembro</span><b>Ver horários</b></span>
-    </a>
-    <div class="site-header__row">
-      <a class="site-header__logo" href="#inicio" aria-label="YDisesare Studio, página inicial">
-        <img src="assets/logo/assinatura-chocolate.svg" alt="YDisesare Studio" width="150" height="40">
-      </a>
-      <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
-        <ul>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#estilos">Técnicas</a></li>
-          <li><a href="#festas">Festas de fim de ano</a></li>
-        </ul>
-        <a class="site-nav__cta" href="#agenda">Agendar horário</a>
-      </nav>
-      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">
-        <span class="menu-toggle__label">Menu</span>
-        <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
-      </button>
+<header class="hd" id="siteHeader">
+  <a class="hd__mark" href="#inicio" aria-label="YDisesare Studio, início">
+    <img src="assets/logo/assinatura-chocolate.svg" alt="YDisesare Studio" width="200" height="53">
+  </a>
+  <nav class="hd__nav" id="siteNav" aria-label="Seções">
+    <ul>
+      <li><a href="#inicio">a maquiadora</a></li>
+      <li><a href="#estilos">as maquiagens</a></li>
+      <li><a href="#onde">atendimento</a></li>
+    </ul>
+    <a class="hd__book" href="#agenda">Agendar horário</a>
+  </nav>
+  <button class="hd__toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+    <span class="hd__label">menu</span><span class="hd__burger" aria-hidden="true"><i></i><i></i></span>
+  </button>
+</header>
+
+<main id="conteudo">
+
+<!-- ====================== INÍCIO ====================== -->
+<div class="view" data-view="inicio">
+
+  <section class="me" id="inicio" aria-labelledby="meTitle">
+    <img class="me__seal" src="assets/logo/mono-chocolate.svg" alt="" aria-hidden="true" width="976" height="810">
+    <h1 class="me__title" id="meTitle">Prazer,<br>sou a <em>Yasmim</em></h1>
+    <div class="me__text">
+      <p class="me__lead" id="aboutLead"></p>
+      <div class="me__body" id="aboutBody"></div>
+      <p class="me__act"><a class="pill" href="#agenda">Agendar horário</a></p>
     </div>
-  </header>
+    <div class="me__art">
+      <figure class="me__fig">
+        <img src="assets/img/c-yas-paleta-1600.webp"
+             srcset="assets/img/c-yas-paleta-900.webp 900w, assets/img/c-yas-paleta-1600.webp 1600w"
+             sizes="(max-width: 880px) 72vw, 38vw"
+             alt="Yasmim Disesare com a paleta na mão" width="1224" height="1600" fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+  </section>
 
-  <main id="conteudo">
-    <!-- ===================== INÍCIO ===================== -->
-    <div class="view" data-view="inicio" data-tone="light">
-      <div class="stack">
-        <section class="cover" id="inicio" aria-labelledby="coverTitle">
-          <img class="cover__word" id="coverWord" src="assets/logo/wordmark-chocolate.svg" alt="" aria-hidden="true" width="1600" height="300">
-          <picture class="cover__figure" id="coverFigure">
-            <source media="(max-width: 760px)" srcset="assets/img/yasmim-retrato-recorte-1000.webp">
-            <img src="assets/img/yasmim-retrato-recorte-1800.webp" alt="Yasmim Disesare, maquiadora e fundadora da YDisesare Studio" width="1078" height="1535" fetchpriority="high">
-          </picture>
-          <div class="cover__foot">
-            <p class="cover__kicker">Maquiadora em São Paulo · atendimento a domicílio</p>
-            <h1 class="cover__title" id="coverTitle">Maquiagem que respeita <em>o&nbsp;seu&nbsp;rosto</em></h1>
-            <a class="cta" href="#agenda"><span class="cta__label">Agendar horário</span><span class="cta__line" aria-hidden="true"></span></a>
-          </div>
-        </section>
+  <section class="wk" id="estilos" aria-labelledby="wkTitle">
+    <div class="sec__head">
+      <p class="eyebrow">as maquiagens</p>
+      <h2 class="sec__title" id="wkTitle">Cada rosto pede uma coisa <em>diferente</em></h2>
+      <p class="sec__lead">A escolha costuma vir do tipo de festa e de quanto a pele precisa aguentar. Toque em uma para ver os detalhes.</p>
+    </div>
+    <ul class="wk__grid" id="workGrid"></ul>
+  </section>
 
-        <section class="about" id="sobre" aria-labelledby="aboutTitle">
-          <div class="about__art">
-            <figure class="archshot">
-              <span class="archshot__echo" aria-hidden="true"></span>
-              <img src="assets/img/m-yasmim-gloss-1400.webp" srcset="assets/img/m-yasmim-gloss-800.webp 800w, assets/img/m-yasmim-gloss-1400.webp 1400w" sizes="(max-width: 860px) 78vw, 36vw" alt="Yasmim Disesare finalizando a maquiagem" width="908" height="1400" loading="lazy">
-            </figure>
+  <section class="ar" id="onde" aria-labelledby="arTitle">
+    <img class="ar__seal" src="assets/logo/selo-rosa.svg" alt="" aria-hidden="true" width="600" height="632">
+    <div class="ar__in">
+      <p class="eyebrow eyebrow--light">atendimento</p>
+      <h2 class="ar__title" id="areaTitle"></h2>
+      <p class="ar__body" id="areaText"></p>
+      <p class="ar__note" id="areaNote"></p>
+      <p class="ar__act"><a class="pill pill--light" href="#agenda">Agendar horário</a></p>
+    </div>
+  </section>
+
+</div>
+
+<!-- ====================== AGENDA ====================== -->
+<div class="view" data-view="agenda" hidden>
+  <section class="bk" id="agenda" aria-labelledby="bkTitle">
+    <a class="back" href="#inicio"><span aria-hidden="true">&#8592;</span> voltar ao início</a>
+
+    <div class="sec__head sec__head--wide">
+      <h1 class="sec__title" id="bkTitle">Agende seu <em>horário</em></h1>
+      <p class="sec__lead">Cada atendimento leva cerca de duas horas, por isso os horários vêm em blocos. Depois do envio da solicitação, você recebe a confirmação pelo WhatsApp.</p>
+      <p class="bk__demo" id="demoFlag" hidden>Calendário de demonstração: os horários são ilustrativos.</p>
+    </div>
+
+    <section class="fx" id="festas" hidden aria-labelledby="fxDates">
+      <span class="fx__sparks" aria-hidden="true">
+        <i style="--s:9px;--o:.85;top:20%;left:9%"></i>
+        <i style="--s:5px;--o:.6;top:62%;left:17%"></i>
+        <i style="--s:12px;--o:.7;bottom:19%;right:11%"></i>
+        <i style="--s:6px;--o:.5;top:26%;right:21%"></i>
+        <i style="--s:4px;--o:.45;bottom:34%;left:38%"></i>
+      </span>
+      <h2 class="fx__dates" id="fxDates"></h2>
+    </section>
+
+    <form class="bk__grid" id="bookingForm" novalidate>
+      <div class="bk__steps">
+
+        <fieldset class="st" id="stepService">
+          <legend><span class="st__n">01</span>A maquiagem</legend>
+          <div class="st__svc" id="serviceChoices"></div>
+          <div class="st__extras" id="extraChoices" hidden></div>
+          <p class="err" id="errService" hidden>Escolha uma maquiagem.</p>
+        </fieldset>
+
+        <fieldset class="st" id="stepDate">
+          <legend><span class="st__n">02</span>As datas</legend>
+          <p class="st__hint">O calendário mostra os dias e horários de atendimento. A disponibilidade de cada data é confirmada pela Yasmim depois que você envia a solicitação.</p>
+          <div class="cal">
+            <div class="cal__years" id="calYears" role="group" aria-label="Ano da agenda"></div>
+            <p class="cal__label" id="calLabel"></p>
+            <div class="cal__months" id="calMonths" hidden role="group" aria-label="Mês"></div>
+            <div class="st__days" id="days" aria-live="polite"></div>
+            <p class="cal__note" id="calNote" hidden></p>
           </div>
-          <div class="about__text">
-            <p class="kicker"><span aria-hidden="true">&#8594;</span> quem vai estar com você</p>
-            <h2 class="about__title" id="aboutTitle">Prazer, sou a <em>Yasmim</em></h2>
-            <p class="about__lead" id="aboutLead"></p>
-            <div class="about__body" id="aboutBody"></div>
-            <blockquote class="about__quote" id="aboutQuote" hidden></blockquote>
-            <a class="cta" href="#estilos"><span class="cta__label">Escolher o meu estilo</span><span class="cta__line" aria-hidden="true"></span></a>
+          <p class="err" id="errDate" hidden>Escolha um dia.</p>
+        </fieldset>
+
+        <fieldset class="st" id="stepTime">
+          <legend><span class="st__n">03</span>O horário</legend>
+          <p class="st__hint" id="timeHint"></p>
+          <div class="st__slots" id="slots" aria-live="polite"></div>
+          <p class="err" id="errTime" hidden>Escolha um horário.</p>
+        </fieldset>
+
+        <fieldset class="st" id="stepData">
+          <legend><span class="st__n">04</span>Seus dados</legend>
+          <div class="fld">
+            <label for="fName">Seu nome</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required aria-describedby="errName">
+            <p class="err" id="errName" hidden>Escreva o seu nome.</p>
           </div>
+          <div class="fld">
+            <label for="fPhone">WhatsApp</label>
+            <input id="fPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(11) 90000-0000" required aria-describedby="errPhone">
+            <p class="err" id="errPhone" hidden>Escreva um número com DDD.</p>
+          </div>
+          <div class="fld">
+            <label for="fPlace">Bairro onde vai se arrumar</label>
+            <input id="fPlace" name="place" type="text" placeholder="Ex.: Vila Mariana, em casa" aria-describedby="helpPlace">
+            <p class="fld__help" id="helpPlace">Para calcular o deslocamento.</p>
+          </div>
+          <fieldset class="fld fld--occ">
+            <legend>Ocasião <span class="opt">opcional</span></legend>
+            <div class="occ">
+              <label class="tick"><input type="radio" name="occasion" value="Confraternização"><span>Confraternização</span></label>
+              <label class="tick"><input type="radio" name="occasion" value="Formatura"><span>Formatura</span></label>
+              <label class="tick"><input type="radio" name="occasion" value="Natal"><span>Natal</span></label>
+              <label class="tick"><input type="radio" name="occasion" value="Ano Novo"><span>Ano Novo</span></label>
+              <label class="tick"><input type="radio" name="occasion" value="Casamento"><span>Casamento</span></label>
+              <label class="tick"><input type="radio" name="occasion" value="Outra"><span>Outra</span></label>
+            </div>
+          </fieldset>
+          <div class="fld">
+            <label for="fNotes">Informações adicionais <span class="opt">opcional</span></label>
+            <input id="fNotes" name="notes" type="text" placeholder="A ocasião, referências de maquiagem, preferências ou outros detalhes do atendimento">
+          </div>
+        </fieldset>
+
+        <section class="pol" id="politicas" aria-labelledby="polTitle">
+          <h3 class="pol__title" id="polTitle">Antes de agendar</h3>
+          <dl class="pol__list" id="policiesList"></dl>
         </section>
       </div>
 
-      <!-- O menu de técnicas -->
-      <section class="menu" id="estilos" aria-labelledby="menuTitle">
-        <div class="menu__peek menu__peek--l" id="peekL" aria-hidden="true"></div>
-        <div class="menu__peek menu__peek--r" id="peekR" aria-hidden="true"></div>
-        <div class="menu__card">
-          <img class="menu__mono" src="assets/logo/mono-chocolate.svg" alt="" aria-hidden="true" width="56" height="46">
-          <p class="label label--center">O menu</p>
-          <h2 class="menu__title" id="menuTitle">Escolha o <em>seu estilo</em></h2>
-          <ol class="menu__list" id="menuList"></ol>
-          <p class="menu__foot">Atendimento a domicílio em São Paulo · cada produção leva cerca de 2 horas</p>
+      <aside class="bk__sum" aria-labelledby="sumTitle">
+        <div class="sum">
+          <h3 class="sum__title" id="sumTitle">A sua solicitação</h3>
+          <ol class="sum__steps" id="ticketSteps">
+            <li data-k="service">Maquiagem</li><li data-k="date">Dia</li><li data-k="time">Horário</li><li data-k="data">Dados</li>
+          </ol>
+          <p class="sum__sentence" id="sentence"></p>
+          <p class="sum__total"><span>Total</span><b id="sTotal">R$ 0</b></p>
+          <p class="sum__pay" id="sumPay"></p>
+          <button type="submit" class="pill pill--full" id="submitBtn">Enviar solicitação pelo WhatsApp</button>
+          <p class="sum__fine">Esta é uma solicitação de horário. Ele só fica garantido depois da confirmação da Yasmim e do pagamento do sinal.</p>
+          <p class="err" id="formStatus" role="status" aria-live="polite"></p>
         </div>
-      </section>
+      </aside>
+    </form>
+  </section>
+</div>
 
-      <section class="home-area" id="onde" aria-labelledby="areaTitle">
-        <p class="label label--center">Onde</p>
-        <h2 class="home-area__title" id="areaTitle"></h2>
-        <p class="home-area__text" id="areaText"></p>
-        <a class="cta" href="#agenda"><span class="cta__label">Agendar horário</span><span class="cta__line" aria-hidden="true"></span></a>
-      </section>
-    </div>
+<div id="techViews"></div>
+</main>
 
-    <!-- ===================== TÉCNICAS (geradas pelo config.js) ===================== -->
-    <div id="techViews"></div>
-
-    <!-- ===================== FESTAS E AGENDA ===================== -->
-    <div class="view" data-view="festas" data-tone="dark" hidden>
-      <section class="fx-hero" id="festas" aria-labelledby="fxTitle">
-        <div class="fx-hero__head">
-          <p class="fx-hero__kicker">Agenda aberta até 24 de dezembro</p>
-          <h1 class="fx-hero__title" id="fxTitle">Festas de <em>fim de ano</em></h1>
-          <p class="fx-hero__lead" id="fxLead"></p>
-        </div>
-        <figure class="framed fx-hero__fig">
-          <img src="assets/img/m-looks-vermelho-1400.webp" srcset="assets/img/m-looks-vermelho-800.webp 800w, assets/img/m-looks-vermelho-1400.webp 1400w" sizes="(max-width: 860px) 78vw, 30vw" alt="Modelo com maquiagem de festa e roupa vermelha" width="1120" height="1400">
-        </figure>
-        <div class="fx-hero__foot">
-          <a class="cta cta--light" href="#agenda"><span class="cta__label">Escolher meu horário</span><span class="cta__line" aria-hidden="true"></span></a>
-        </div>
-      </section>
-
-      <section class="booking" id="agenda" aria-labelledby="bookingTitle">
-        <header class="booking__head">
-          <p class="label">Agenda</p>
-          <h2 class="booking__title" id="bookingTitle">Monte o seu <em>horário</em></h2>
-          <p class="booking__lead">Cada atendimento leva cerca de 2 horas, por isso os horários vêm em blocos. O pedido chega para a Yasmim pelo WhatsApp e ela confirma com você.</p>
-          <p class="demo-flag" id="demoFlag" hidden>Agenda em demonstração: os horários ocupados são ilustrativos e nenhum horário é reservado de verdade.</p>
-        </header>
-
-        <form class="booking__grid" id="bookingForm" novalidate>
-          <div class="booking__steps">
-            <fieldset class="bstep" id="stepService">
-              <legend><span class="bstep__n">I</span>A técnica</legend>
-              <div class="svc" id="serviceChoices" role="radiogroup" aria-label="Técnica"></div>
-              <div class="extras" id="extraChoices" hidden></div>
-              <p class="field-error" id="errService" hidden>Escolha uma técnica.</p>
-            </fieldset>
-
-            <fieldset class="bstep" id="stepDate">
-              <legend><span class="bstep__n">II</span>O dia</legend>
-              <div class="days" id="days"></div>
-              <p class="field-error" id="errDate" hidden>Escolha um dia disponível.</p>
-            </fieldset>
-
-            <fieldset class="bstep" id="stepTime">
-              <legend><span class="bstep__n">III</span>O horário</legend>
-              <p class="bstep__hint" id="timeHint">Escolha um dia para ver os horários.</p>
-              <div class="slots" id="slots"></div>
-              <p class="field-error" id="errTime" hidden>Escolha um horário.</p>
-            </fieldset>
-
-            <fieldset class="bstep" id="stepData">
-              <legend><span class="bstep__n">IV</span>Seus dados</legend>
-              <div class="fields">
-                <div class="field"><label for="fName">Seu nome</label><input id="fName" name="name" type="text" autocomplete="name" required><p class="field-error" id="errName" hidden>Conte como você se chama.</p></div>
-                <div class="field"><label for="fPhone">WhatsApp</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required><p class="field-error" id="errPhone" hidden>Informe um número com DDD.</p></div>
-                <div class="field field--wide"><label for="fPlace">Bairro onde vai se arrumar</label><input id="fPlace" name="place" type="text" placeholder="Ex.: Vila Mariana, em casa"><p class="field-help">Para calcular o deslocamento.</p></div>
-                <fieldset class="field field--wide occasion"><legend>Ocasião <span class="optional">opcional</span></legend>
-                  <div class="occasion__list">
-                    <label><input type="radio" name="occasion" value="Confraternização"><span>Confraternização</span></label>
-                    <label><input type="radio" name="occasion" value="Formatura"><span>Formatura</span></label>
-                    <label><input type="radio" name="occasion" value="Natal"><span>Natal</span></label>
-                    <label><input type="radio" name="occasion" value="Ano Novo"><span>Ano Novo</span></label>
-                    <label><input type="radio" name="occasion" value="Outra"><span>Outra</span></label>
-                  </div>
-                </fieldset>
-                <div class="field field--wide"><label for="fNotes">Algo que a Yasmim precisa saber <span class="optional">opcional</span></label><input id="fNotes" name="notes" type="text" placeholder="Referências, tipo de pele, horário da festa"></div>
-              </div>
-            </fieldset>
-          </div>
-
-          <aside class="ticket" id="summary" aria-labelledby="ticketTitle">
-            <img class="ticket__mono" src="assets/logo/mono-rosa.svg" alt="" aria-hidden="true" width="56" height="46">
-            <h3 class="ticket__title" id="ticketTitle">O seu pedido</h3>
-            <ol class="ticket__steps" id="ticketSteps" aria-label="Progresso">
-              <li data-k="service">Técnica</li><li data-k="date">Dia</li><li data-k="time">Horário</li><li data-k="data">Dados</li>
-            </ol>
-            <p class="ticket__sentence" id="sentence" aria-live="polite"></p>
-            <div class="ticket__total"><span>Total</span><b id="sTotal">R$ 0</b></div>
-            <button type="submit" class="ticket__send" id="submitBtn">Enviar pedido pelo WhatsApp <span aria-hidden="true">→</span></button>
-            <p class="ticket__fine">O horário fica garantido depois da confirmação da Yasmim e do pagamento do sinal.</p>
-            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-          </aside>
-        </form>
-      </section>
-
-      <section class="policies" id="politicas" aria-labelledby="policiesTitle">
-        <h2 class="policies__title" id="policiesTitle">Combinados</h2>
-        <dl class="policies__list" id="policiesList"></dl>
-      </section>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="site-footer__cols">
-      <p class="site-footer__brand">YDisesare&nbsp;Studio</p>
-      <div><p class="site-footer__label">Onde</p><p id="footWhere"></p></div>
-      <div><p class="site-footer__label">Contato</p><p class="site-footer__links" id="footLinks"></p></div>
-      <div><p class="site-footer__label">Navegar</p>
-        <p class="site-footer__nav"><a href="#inicio">Início</a><a href="#estilos">Técnicas</a><a href="#festas">Festas de fim de ano</a></p></div>
-    </div>
-    <p class="site-footer__fine">© <span id="year"></span> YDisesare Studio<span id="draftNote" hidden> · Versão de apresentação: valores, textos e condições em revisão.</span></p>
-  </footer>
-
-  <div class="mobile-bar" id="mobileBar">
-    <p class="mobile-bar__info" id="mobileInfo">Festas de fim de ano</p>
-    <a class="mobile-bar__cta" href="#agenda" id="mobileCta">Agendar</a>
+<footer class="ft">
+  <div class="ft__top">
+    <p class="ft__title">Vamos marcar?</p>
+    <p class="ft__line">Maquiadora em São Paulo · atendimento a domicílio</p>
   </div>
-
-  <dialog class="lightbox" id="lightbox" aria-label="Foto">
-    <button class="lightbox__close" id="lbClose" aria-label="Fechar">Fechar</button>
-    <button class="lightbox__nav" id="lbPrev" aria-label="Foto anterior">←</button>
-    <figure class="lightbox__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
-    <button class="lightbox__nav" id="lbNext" aria-label="Próxima foto">→</button>
-  </dialog>
-
-  <dialog class="modal" id="sendModal" aria-labelledby="sendTitle">
-    <h3 id="sendTitle">Pedido pronto</h3>
-    <p id="sendText"></p>
-    <pre class="modal__msg" id="sendMsg"></pre>
-    <div class="modal__actions">
-      <a class="modal__btn" id="waLink" href="#" target="_blank" rel="noopener" hidden>Abrir o WhatsApp</a>
-      <button class="modal__btn modal__btn--line" id="copyBtn" type="button">Copiar mensagem</button>
-      <button class="modal__close" id="closeModal" type="button">Fechar</button>
+  <div class="ft__cols">
+    <div><p class="ft__lbl">onde</p><p id="footWhere"></p></div>
+    <div><p class="ft__lbl">contato</p><p id="footLinks"></p></div>
+    <div><p class="ft__lbl">navegar</p>
+      <p class="ft__nav"><a href="#inicio">A maquiadora</a><a href="#estilos">As maquiagens</a><a href="#onde">Atendimento</a><a href="#agenda">Agendar</a></p>
     </div>
-  </dialog>
+  </div>
+  <p class="ft__fine">© <span id="year"></span> YDisesare Studio</p>
+</footer>
 
-  <a class="wa" id="waFloat" href="#agenda" aria-label="Falar no WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.7C5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.8-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg>
+<div class="mb" id="mobileBar">
+  <a class="mb__wa" id="mobileWa" href="#agenda" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#waIcon"/></svg>
   </a>
-  <script src="config.js"></script>
-  <script src="script.js"></script>
+  <span class="mb__info" id="mobileInfo"></span>
+  <a class="mb__cta" id="mobileCta" href="#agenda">Agendar</a>
+</div>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="waIcon" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 5.83 2.42 8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.86-.87 2.1s.9 2.43 1.02 2.6c.12.16 1.76 2.69 4.26 3.77.6.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></symbol></svg>
+
+<a class="wa" id="waFloat" href="#agenda" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#waIcon"/></svg>
+</a>
+
+<dialog class="md" id="sendModal" aria-labelledby="sendTitle">
+  <h2 id="sendTitle">Solicitação pronta</h2>
+  <p id="sendText"></p>
+  <pre class="md__msg" id="sendMsg"></pre>
+  <div class="md__act">
+    <a class="pill" id="waLink" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+    <button type="button" class="pill pill--line" id="copyBtn">Copiar mensagem</button>
+    <button type="button" class="md__close" id="closeModal">Fechar</button>
+  </div>
+</dialog>
+
+<dialog class="lb" id="lightbox" aria-label="Foto ampliada">
+  <button type="button" class="lb__close" id="lbClose" aria-label="Fechar">×</button>
+  <button type="button" class="lb__nav lb__nav--prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+  <img id="lbImg" alt="">
+  <button type="button" class="lb__nav lb__nav--next" id="lbNext" aria-label="Próxima foto">›</button>
+  <p class="lb__cap" id="lbCap"></p>
+</dialog>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
