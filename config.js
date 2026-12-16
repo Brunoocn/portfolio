@@ -25,13 +25,29 @@ const SITE_CONFIG = {
     // Somente números, com DDI e DDD. Exemplo: "5511999999999"
     whatsapp: "5511937702907",
     // Endereço completo do perfil. Exemplo: "https://instagram.com/usuario"
-    instagram: ""
+    instagram: "https://www.instagram.com/ydisesare_studio"
   },
 
   seasonalCampaign: {
     enabled: true,
     title: "Festas de fim de ano",   // usado só na faixa do topo
-    text: "Atendimentos até 24 de dezembro"
+    text: "Atendimentos até 24 de dezembro",
+
+    // A lâmina de fim de ano, no alto da agenda.
+    // image: a foto da make de Natal. Enquanto estiver vazio, aparece
+    // "foto em breve" no lugar. Ponha o caminho sem o -800/-1400 no fim.
+    image: "assets/img/m-natal",
+    imageAlt: "Yasmim com a make de Natal: esfumado quente, batom vermelho escuro e blusa verde",
+    note: "Depois do dia 24 a agenda volta em janeiro, já em 2027.",
+
+    // Valor único de fim de ano: enquanto a campanha estiver ligada, toda
+    // técnica sai por este valor. Deixe null para voltar aos valores de cada
+    // uma. O adicional de penteado continua valendo à parte.
+    flatPrice: 250,
+    flatLabel: "valor de fim de ano",
+
+    // a palavra que forma o fundo de letras da página de fim de ano
+    patternWord: "merry christmas"
   },
 
   booking: {
@@ -116,32 +132,32 @@ const SITE_CONFIG = {
   services: [
     {
       id: "pele-resistente",
+      match: { ocasiao: ["casamento", "noite"], pele: ["marcada"], penteado: false },
       theme: "resistente",        // visual da página da técnica
       occasion: "Para festas longas, casamentos e eventos à noite.",
       name: "Pele Resistente",
       price: 270,
-      description: "O foco desta produção é a pele. A preparação leva mais tempo, a cobertura é construída em camadas finas até uniformizar o tom e o acabamento é selado para se comportar melhor ao longo da noite. É o que a diferencia de uma maquiagem social comum, montada em menos etapas.",
+      description: "O foco desta produção é a pele. A preparação leva mais tempo, a cobertura é construída em camadas finas até uniformizar o tom e o acabamento é selado para se comportar melhor ao longo da noite. É o que a diferencia de uma maquiagem social comum, montada em menos etapas. O penteado não está incluso: pode ser somado como adicional no mesmo atendimento.",
       includes: ["Maquiagem completa"],
       // Texto da técnica e do processo criativo. Pedir para a Yasmim.
       technique: "",
       images: [
-        { src: "assets/img/m-looks-vermelho", cut: "assets/img/c-looks-vermelho", alt: "Modelo com pele resistente, delineado gráfico marcado e roupa vermelha", model: "" },
-        { src: "assets/img/m-yasmim-retrato", cut: "assets/img/c-yasmim-retrato", alt: "Yasmim Disesare com pele resistente e cabelo em ondas", model: "" }
+        { src: "assets/img/m-isa", cut: "", alt: "Isa, morena de cabelo liso, com pele marcada e esfumado escuro", model: "Isa" }
       ],
-      extras: [{ id: "penteado", name: "Penteado", price: 120 }],
+      extras: [{ id: "penteado", name: "Penteado", price: 150 }],
       status: "confirmado"
     },
     {
       id: "make-social-penteado",
+      match: { ocasiao: ["jantar", "aniversario", "noite"], pele: ["marcada", "leve"], penteado: true },
       theme: "social",        // visual da página da técnica
       occasion: "Para jantares, aniversários e festas.",
       name: "Make Social + Penteado",
       price: 350,
-      description: "Maquiagem e penteado no mesmo atendimento, pensados em conjunto. O penteado é definido a partir da maquiagem, do que você vai vestir e do tipo de festa, em vez de ser resolvido separado. O ganho é de tempo e de coerência entre as duas coisas.",
+      description: "Maquiagem e penteado no mesmo atendimento, pensados em conjunto. O penteado é definido a partir da maquiagem, do que você vai vestir e do tipo de festa, em vez de ser resolvido separado. O ganho é de tempo e de coerência entre as duas coisas. O penteado está incluso no valor.",
       includes: ["Maquiagem", "Penteado"],
       technique: "",
       images: [
-        { src: "assets/img/m-yas-paleta", cut: "assets/img/c-yas-paleta", alt: "Yasmim com maquiagem social, batom vermelho e blush marcado, com a paleta na mão", model: "" },
         { src: "assets/img/m-yas-paleta-perfil", cut: "assets/img/c-yas-paleta-perfil", alt: "Yasmim de perfil, escolhendo as cores na paleta", model: "" }
       ],
       extras: [],
@@ -149,54 +165,57 @@ const SITE_CONFIG = {
     },
     {
       id: "natural-make",
+      match: { ocasiao: ["dia"], pele: ["leve"], penteado: false },
       theme: "natural",        // visual da página da técnica
       occasion: "Para o dia a dia, trabalho, almoço e ensaios.",
       name: "Natural Make",
       price: 150,
-      description: "Maquiagem leve, que mantém a textura da pele à mostra. A cobertura entra só onde é necessária, as cores ficam próximas do tom natural e o acabamento é discreto. Realça os traços sem mudar o rosto.",
+      description: "Maquiagem leve, que mantém a textura da pele à mostra. A cobertura entra só onde é necessária, as cores ficam próximas do tom natural e o acabamento é discreto. Realça os traços sem mudar o rosto. O penteado não está incluso: as ondas ou o penteado completo podem ser somados como adicional.",
       includes: ["Maquiagem natural"],
-      note: "O penteado é agendado à parte.",
       technique: "",
       images: [
         { src: "assets/img/m-modelo-marrom", cut: "assets/img/c-modelo-marrom", alt: "Modelo com maquiagem natural, pele luminosa e cabelo liso", model: "" }
       ],
       extras: [
         { id: "ondas", name: "Ondas", price: 80 },
-        { id: "penteado", name: "Penteado", price: 120 }
+        { id: "penteado", name: "Penteado", price: 150 }
       ],
       status: "confirmado"
     },
     {
       id: "debutante-formatura",
+      match: { ocasiao: ["formatura", "debutante"], pele: ["marcada"], penteado: false },
       theme: "debutante",        // visual da página da técnica
       occasion: "Para quinze anos, debutante e formatura.",
       name: "Debutante / Formatura",
       price: 380,
-      description: "Produção definida a partir do vestido, do tema da festa e do estilo de quem vai usar, sem fórmula pronta. Entra preparação de pele e um acabamento pensado para fotografar bem, já que boa parte da noite vira registro.",
+      description: "Produção definida a partir do vestido, do tema da festa e do estilo de quem vai usar, sem fórmula pronta. Entra preparação de pele e um acabamento pensado para fotografar bem, já que boa parte da noite vira registro. O penteado não está incluso: entra como adicional, a partir de R$ 150, de acordo com o que for combinado.",
       includes: ["Maquiagem completa"],
       technique: "",
       images: [
-        { src: "assets/img/m-yas-fone", cut: "assets/img/c-yas-fone", alt: "Yasmim com maquiagem de festa, batom vermelho e cabelo em ondas, falando ao telefone", model: "" }
+        { src: "assets/img/m-natural-branco", cut: "", alt: "Amanda, de blusa branca, com maquiagem de debutante", model: "Amanda" },
+        { src: "assets/img/m-yas-fone", cut: "assets/img/c-yas-fone", alt: "Yasmim com maquiagem de debutante, batom vermelho e cabelo em ondas", model: "Yasmim" }
       ],
-      extras: [],
-      status: "preliminar"
+      extras: [{ id: "penteado", name: "Penteado", price: 150, from: true }],
+      status: "confirmado"
     },
     {
       id: "make-lux",
+      match: { ocasiao: ["noite", "aniversario"], pele: ["marcada"], penteado: false },
       theme: "lux",        // visual da página da técnica
-      occasion: "Para produções completas e personalizadas.",
+      occasion: "Para festas e produções com o olhar em destaque.",
       name: "Make Lux",
-      price: null,
-      description: "A produção mais elaborada do estúdio. Mais tempo em cada etapa: preparação de pele, desenho de olhos em mais camadas e acabamento trabalhado ponto a ponto, com penteado semipreso ou tranças. É para quem quer a produção inteira desenhada do começo ao fim.",
-      includes: ["Maquiagem", "Penteado semipreso ou tranças"],
+      price: 200,
+      description: "Produção construída em torno do desenho dos olhos: esfumado somado a delineado gatinho. O penteado não está incluso; as ondas podem ser somadas como adicional.",
+      includes: ["Maquiagem com esfumado e delineado gatinho"],
       technique: "",
       images: [
         { src: "assets/img/m-looks-cacheado", cut: "assets/img/c-looks-cacheado", alt: "Modelo de cabelo cacheado com delineado e blush rosado", model: "" },
-        { src: "assets/img/m-natural-branco", cut: "assets/img/c-natural-branco", alt: "Modelo morena com maquiagem Lux e cabelo em ondas de babyliss", model: "" },
-        { src: "assets/img/m-looks-loira", cut: "assets/img/c-looks-loira", alt: "Modelo de cabelo loiro e morena com sombra iluminada e ondas", model: "" }
+        { src: "assets/img/m-looks-loira", cut: "assets/img/c-looks-loira", alt: "Modelo de cabelo loiro e morena com sombra iluminada e ondas", model: "" },
+        { src: "assets/img/m-ruiva", cut: "", alt: "Modelo ruiva com esfumado dourado, delineado gatinho e gloss", model: "" }
       ],
-      extras: [],
-      status: "preliminar"
+      extras: [{ id: "ondas", name: "Ondas", price: 80 }],
+      status: "confirmado"
     }
   ],
 
