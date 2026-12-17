@@ -158,7 +158,7 @@ const SITE_CONFIG = {
       includes: ["Maquiagem", "Penteado"],
       technique: "",
       images: [
-        { src: "assets/img/m-yas-paleta-perfil", cut: "assets/img/c-yas-paleta-perfil", alt: "Yasmim de perfil, escolhendo as cores na paleta", model: "" }
+        { src: "assets/img/m-yas-social", cut: "", alt: "Yasmim com make social e penteado em ondas soltas", model: "Yasmim" }
       ],
       extras: [],
       status: "confirmado"
