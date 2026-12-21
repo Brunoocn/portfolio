@@ -176,6 +176,20 @@
     }).join("");
   }
 
+  /* ---------- atalhos: ir direto para uma técnica ou para as festas ---------- */
+  {
+    const caixa = $("#atalhos"), lista = $("#atalhosPills");
+    if (caixa && lista) {
+      const itens = [];
+      if (SC && SC.enabled) {
+        itens.push(`<li><a class="wk__pill wk__pill--festas" href="#festas">${esc(SC.title || "Festas de fim de ano")}</a></li>`);
+      }
+      S.forEach((x) => itens.push(`<li><a class="wk__pill" href="#tecnica-${x.id}">${nameHTML(x.name)}</a></li>`));
+      lista.innerHTML = itens.join("");
+      caixa.hidden = !itens.length;
+    }
+  }
+
   /* ---------- o loop: as fotos passando, com pausa de verdade ---------- */
   {
     const track = $("#lpTrack");
@@ -690,7 +704,7 @@
   go(location.hash.slice(1) || "inicio", { push: false, instant: true });
   // os blocos entram com uma transição conforme a tela rola.
   // A capa fica de fora: ela já está na tela quando a página abre.
-  [".lp", ".wk .sec__head", ".gd", ".ar__in", ".fs__hero", ".fs__val",
+  [".lp", ".wk .sec__head", ".wk__atalhos", ".gd", ".ar__in", ".fs__hero", ".fs__val",
    ".bk .sec__head", ".calwrap", ".st", ".pol", ".go", ".tp__txt", ".tp__fig",
    ".td", ".tn", ".ot__grid"].forEach((sel) => {
     $$(sel).forEach((el) => el.classList.add("reveal"));
